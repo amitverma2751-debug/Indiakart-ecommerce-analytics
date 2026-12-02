@@ -22,6 +22,9 @@ to find where the business loses revenue.
 ## Tools
 Python (pandas, matplotlib, seaborn), Power BI, DAX, Jupyter
 
+## Acknowledgements
+Built with guidance in some steps from an AI assistant
+
 ## Files
 - charts/: 10 charts
 - notebooks/: Phase 1 to 3 notebooks
